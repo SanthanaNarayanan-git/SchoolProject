@@ -12,6 +12,8 @@ import FacultyDashboard from './screens/FacultyDashboard';
 import StudentDashboard from './screens/StudentDashboard';
 import ChangePasswordScreen from './screens/ChangePasswordScreen';
 
+//Practicing git
+
 const Stack = createNativeStackNavigator();
 
 // theme centralized in ./theme
